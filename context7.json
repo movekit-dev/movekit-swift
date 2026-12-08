@@ -1,0 +1,19 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "MoveKit Swift",
+  "description": "Zero-dependency Swift 5.9+ SwiftPM package for MoveKit's 697-exercise 3D animation library: Codable models for movekit.com/catalog.json, keyless async/await catalog loader and search, preview/local/hosted media resolver, and a muted SwiftUI looping video player.",
+  "folders": [],
+  "excludeFolders": [
+    ".github",
+    ".build",
+    ".swiftpm"
+  ],
+  "excludeFiles": [
+    "LICENSE"
+  ],
+  "rules": [
+    "Use MoveKitClient() with no API key to fetch and search https://movekit.com/catalog.json.",
+    "Use ExerciseMediaResolver with .preview for local development, staging, and evaluation only; switch to .local(directory:) or .hosted(baseURL:) with owned MoveKit assets before shipping.",
+    "Use MoveKitLoopingPlayer for muted inline SwiftUI playback of loopable H.264 MP4 clips."
+  ]
+}
