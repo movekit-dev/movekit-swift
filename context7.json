@@ -1,7 +1,7 @@
 {
   "$schema": "https://context7.com/schema/context7.json",
   "projectTitle": "MoveKit Swift",
-  "description": "Zero-dependency Swift 5.9+ SwiftPM package for MoveKit's 697-exercise 3D animation library: Codable models for movekit.com/catalog.json, keyless async/await catalog loader and search, preview/local/hosted media resolver, and a muted SwiftUI looping video player.",
+  "description": "Zero-dependency Swift 5.9+ SwiftPM package for MoveKit's 3D exercise animation library: Codable models for movekit.com/catalog.json, keyless async/await catalog loader and search, preview/local/hosted media resolver, and a muted SwiftUI looping video player.",
   "folders": [],
   "excludeFolders": [
     ".github",

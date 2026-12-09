@@ -5,7 +5,7 @@ import FoundationNetworking
 
 /// Keyless async/await client for fetching and searching the public MoveKit exercise catalogue.
 public final class MoveKitClient: @unchecked Sendable {
-    /// Default public catalogue endpoint serving all 697 MoveKit exercises with no API key.
+    /// Default public catalogue endpoint serving the MoveKit exercise catalog with no API key.
     public static let defaultCatalogURL = URL(string: "https://movekit.com/catalog.json")!
 
     /// CDN mirror of the public exercise catalogue via jsDelivr.
