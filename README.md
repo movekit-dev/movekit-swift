@@ -97,7 +97,7 @@ struct ExerciseCardView: View {
 
 ### 3. Switch from dev previews to paid assets in one line
 
-Build against free watermarked previews during local development and staging, then flip `MoveKitMediaMode` to `.local(directory:)` (for bundled or self-hosted paid pack assets) or `.hosted(baseURL:)` (for MoveKit Hosted or your own CDN) with zero changes to your SwiftUI views:
+Build against free watermarked previews during local development and staging, then flip `MoveKitMediaMode` to `.local(directory:)` (for bundled paid pack assets) or `.hosted(baseURL:)` (for your own CDN or object storage) with zero changes to your SwiftUI views:
 
 ```swift
 // Local development, staging, and evaluation only (watermarked previews)
@@ -109,7 +109,7 @@ let localResolver = ExerciseMediaResolver(
     catalog: catalog
 )
 
-// Clean H.264 MP4s and posters hosted on MoveKit Hosted or your own CDN
+// Clean H.264 MP4s and posters hosted on your own CDN or object storage
 let hostedResolver = ExerciseMediaResolver(
     mode: .hosted(baseURL: URL(string: "https://cdn.yourapp.com/movekit")!),
     catalog: catalog
@@ -167,12 +167,12 @@ struct MuscleExercisePickerView: View {
 
 ## Free vs Paid
 
-| | Free (`catalog.json` + `MoveKit` SwiftPM) | Paid Packs (one-time) | MoveKit Hosted (optional add-on) |
-| --- | --- | --- | --- |
-| **Exercise metadata** | All <!-- movekit:count -->697<!-- /movekit:count --> exercises (CC BY 4.0 data, free for commercial apps) | All owned exercises + audited coaching cues (JSON & CSV) | All owned exercises + audited coaching cues |
-| **3D MP4 videos & posters** | Watermarked previews on `previews.movekit.com` (dev, staging, and evaluation only) | Clean unwatermarked high-resolution H.264 MP4s + exact first-frame PNG posters + print posters (self-host offline) | Clean streaming URLs from `media.movekit.com` with no videos in your app bundle |
-| **Pricing** | US$0 | Individual clips US$4.99; Starter Pack (<!-- movekit:pack-starter -->175<!-- /movekit:pack-starter -->) US$199, Home Pack (<!-- movekit:pack-home -->384<!-- /movekit:pack-home -->) US$269, Gym Pack (<!-- movekit:pack-gym -->474<!-- /movekit:pack-gym -->) US$329, Complete Pack (<!-- movekit:pack-complete -->697<!-- /movekit:pack-complete -->) US$399 (localized by country; API included; 12 months of qualifying new releases) | Optional monthly add-on from US$29/mo (25 GB), US$99/mo (100 GB), or US$299/mo (500 GB) in US list prices, localized by country (requires a pack or clip purchase) |
-| **Media mode** | `.preview` | `.local(directory:)` | `.hosted(baseURL:)` |
+| | Free (`catalog.json` + `MoveKit` SwiftPM) | Paid Packs (one-time) |
+| --- | --- | --- |
+| **Exercise metadata** | All <!-- movekit:count -->697<!-- /movekit:count --> exercises (CC BY 4.0 data, free for commercial apps) | All owned exercises + audited coaching cues (JSON & CSV) |
+| **3D MP4 videos & posters** | Watermarked previews on `previews.movekit.com` (dev, staging, and evaluation only) | Clean unwatermarked high-resolution H.264 MP4s + exact first-frame PNG posters + print posters (self-host offline or on your own CDN) |
+| **Pricing** | US$0 | Individual clips US$4.99; Starter Pack (<!-- movekit:pack-starter -->175<!-- /movekit:pack-starter -->) US$199, Home Pack (<!-- movekit:pack-home -->384<!-- /movekit:pack-home -->) US$269, Gym Pack (<!-- movekit:pack-gym -->474<!-- /movekit:pack-gym -->) US$329, Complete Pack (<!-- movekit:pack-complete -->697<!-- /movekit:pack-complete -->) US$399 (localized by country; API included; 12 months of qualifying new releases) |
+| **Media mode** | `.preview` | `.local(directory:)` or `.hosted(baseURL:)` (your own CDN) |
 
 ## Requirements
 
