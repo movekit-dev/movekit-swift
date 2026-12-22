@@ -1,6 +1,6 @@
 # MoveKit Swift
 
-Zero-dependency SwiftPM package for [MoveKit](https://movekit.com/?utm_source=github&utm_medium=readme&utm_campaign=movekit-swift), a library of <!-- movekit:count -->708<!-- /movekit:count --> loopable 3D exercise animations across <!-- movekit:muscles -->16<!-- /movekit:muscles --> muscles and <!-- movekit:equipment -->29<!-- /movekit:equipment --> equipment types.
+Zero-dependency SwiftPM package for [MoveKit](https://movekit.com/?utm_source=github&utm_medium=readme&utm_campaign=movekit-swift), a library of <!-- movekit:count -->711<!-- /movekit:count --> loopable 3D exercise animations across <!-- movekit:muscles -->16<!-- /movekit:muscles --> muscles and <!-- movekit:equipment -->29<!-- /movekit:equipment --> equipment types.
 
 Built for SwiftUI and Apple platforms (iOS 15+, macOS 13+, watchOS 8+, tvOS 15+) with typed `Codable` + `Sendable` models for `movekit.com/catalog.json`, a keyless async/await catalogue loader and search engine, a one-line media resolver (`.preview`, `.local`, `.hosted`), and a muted `AVQueuePlayer` + `AVPlayerLooper` SwiftUI player.
 
@@ -11,7 +11,7 @@ Built for SwiftUI and Apple platforms (iOS 15+, macOS 13+, watchOS 8+, tvOS 15+)
 </p>
 
 <p align="center">
-  <em><!-- movekit:count -->708<!-- /movekit:count --> exercises, <!-- movekit:muscles -->16<!-- /movekit:muscles --> muscles, <!-- movekit:equipment -->29<!-- /movekit:equipment --> equipment types, <!-- movekit:patterns -->14<!-- /movekit:patterns --> movement patterns. Watermarked previews on <code>previews.movekit.com</code> are for development, staging, and evaluation only; clean unwatermarked H.264 MP4 clips and exact first-frame posters ship via MoveKit.</em>
+  <em><!-- movekit:count -->711<!-- /movekit:count --> exercises, <!-- movekit:muscles -->16<!-- /movekit:muscles --> muscles, <!-- movekit:equipment -->29<!-- /movekit:equipment --> equipment types, <!-- movekit:patterns -->14<!-- /movekit:patterns --> movement patterns. Watermarked previews on <code>previews.movekit.com</code> are for development, staging, and evaluation only; clean unwatermarked H.264 MP4 clips and exact first-frame posters ship via MoveKit.</em>
 </p>
 
 [Docs](https://movekit.com/docs?utm_source=github&utm_medium=readme&utm_campaign=movekit-swift) | [Browse all exercises](https://movekit.com/library?utm_source=github&utm_medium=readme&utm_campaign=movekit-swift) | [Live JSON catalogue](https://movekit.com/catalog.json) | [Open exercise database](https://github.com/movekit-dev/exercise-database) | [TypeScript SDK & CLI](https://github.com/movekit-dev/movekit)
@@ -47,7 +47,7 @@ https://github.com/movekit-dev/movekit-swift.git
 
 ## Quick Start
 
-### 1. Load and search all <!-- movekit:count -->708<!-- /movekit:count --> exercises (no API key)
+### 1. Load and search all <!-- movekit:count -->711<!-- /movekit:count --> exercises (no API key)
 
 ```swift
 import MoveKit
@@ -122,7 +122,7 @@ let media = hostedResolver.resolve(exercise)
 
 ## Pairing with `MuscleMap`
 
-Building an interactive body-part picker or workout summary screen? Pair `MoveKit` with [`melihcolpan/MuscleMap`](https://github.com/melihcolpan/MuscleMap) on Swift Package Index. `MuscleMap` renders interactive SVG front/back anatomy diagrams in SwiftUI, while `MoveKit` supplies the <!-- movekit:count -->708<!-- /movekit:count -->-exercise database, muscle taxonomy, and looping 3D MP4 player:
+Building an interactive body-part picker or workout summary screen? Pair `MoveKit` with [`melihcolpan/MuscleMap`](https://github.com/melihcolpan/MuscleMap) on Swift Package Index. `MuscleMap` renders interactive SVG front/back anatomy diagrams in SwiftUI, while `MoveKit` supplies the <!-- movekit:count -->711<!-- /movekit:count -->-exercise database, muscle taxonomy, and looping 3D MP4 player:
 
 ```swift
 import SwiftUI
@@ -169,9 +169,9 @@ struct MuscleExercisePickerView: View {
 
 | | Free (`catalog.json` + `MoveKit` SwiftPM) | Paid Packs (one-time) |
 | --- | --- | --- |
-| **Exercise metadata** | All <!-- movekit:count -->708<!-- /movekit:count --> exercises (CC BY 4.0 data, free for commercial apps) | All owned exercises + audited coaching cues (JSON & CSV) |
+| **Exercise metadata** | All <!-- movekit:count -->711<!-- /movekit:count --> exercises (CC BY 4.0 data, free for commercial apps) | All owned exercises + audited coaching cues (JSON & CSV) |
 | **3D MP4 videos & posters** | Watermarked previews on `previews.movekit.com` (dev, staging, and evaluation only) | Clean unwatermarked high-resolution H.264 MP4s + exact first-frame PNG posters + print posters (self-host offline or on your own CDN) |
-| **Pricing** | US$0 | Individual clips US$<!-- movekit:price-clip -->4.99<!-- /movekit:price-clip -->; Starter Pack (<!-- movekit:pack-starter -->176<!-- /movekit:pack-starter -->) US$<!-- movekit:price-starter -->199<!-- /movekit:price-starter -->, Home Pack (<!-- movekit:pack-home -->389<!-- /movekit:pack-home -->) US$<!-- movekit:price-home -->269<!-- /movekit:price-home -->, Gym Pack (<!-- movekit:pack-gym -->482<!-- /movekit:pack-gym -->) US$<!-- movekit:price-gym -->329<!-- /movekit:price-gym -->, Complete Pack (<!-- movekit:pack-complete -->708<!-- /movekit:pack-complete -->) US$<!-- movekit:price-complete -->399<!-- /movekit:price-complete --> (localized by country; API included; 12 months of qualifying new releases) |
+| **Pricing** | US$0 | Individual clips US$<!-- movekit:price-clip -->4.99<!-- /movekit:price-clip -->; Starter Pack (<!-- movekit:pack-starter -->176<!-- /movekit:pack-starter -->) US$<!-- movekit:price-starter -->199<!-- /movekit:price-starter -->, Home Pack (<!-- movekit:pack-home -->389<!-- /movekit:pack-home -->) US$<!-- movekit:price-home -->269<!-- /movekit:price-home -->, Gym Pack (<!-- movekit:pack-gym -->484<!-- /movekit:pack-gym -->) US$<!-- movekit:price-gym -->329<!-- /movekit:price-gym -->, Complete Pack (<!-- movekit:pack-complete -->711<!-- /movekit:pack-complete -->) US$<!-- movekit:price-complete -->399<!-- /movekit:price-complete --> (localized by country; API included; 12 months of qualifying new releases) |
 | **Media mode** | `.preview` | `.local(directory:)` or `.hosted(baseURL:)` (your own CDN) |
 
 ## Requirements
